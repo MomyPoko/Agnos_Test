@@ -1,0 +1,98 @@
+[
+  {
+    "httpRequest": {
+      "method": "GET",
+      "path": "/patient/search/1234567890123"
+    },
+    "httpResponse": {
+      "statusCode": 200,
+      "body": {
+        "first_name_th": "ชวัล",
+        "middle_name_th": "",
+        "last_name_th": "หน่อง",
+        "first_name_en": "Chavan",
+        "middle_name_en": "",
+        "last_name_en": "Nong",
+        "date_of_birth": "2001-01-13",
+        "patient_hn": "HN123456",
+        "national_id": "1234567890123",
+        "passport_id": "AB1234567",
+        "phone_number": "0812345678",
+        "email": "c.n@example.com",
+        "gender": "M"
+      }
+    }
+  },
+  {
+    "httpRequest": {
+      "method": "GET",
+      "path": "/patient/search/AB1234567"
+    },
+    "httpResponse": {
+      "statusCode": 200,
+      "body": {
+        "first_name_th": "ชวัล",
+        "middle_name_th": "",
+        "last_name_th": "หน่อง",
+        "first_name_en": "Chavan",
+        "middle_name_en": "",
+        "last_name_en": "Nong",
+        "date_of_birth": "2001-01-13",
+        "patient_hn": "HN123456",
+        "national_id": "1234567890123",
+        "passport_id": "AB1234567",
+        "phone_number": "0812345678",
+        "email": "c.n@example.com",
+        "gender": "M"
+      }
+    }
+  },
+  {
+    "httpRequest": {
+      "method": "GET",
+      "path": "/patient/search/0987654321098"
+    },
+    "httpResponse": {
+      "statusCode": 200,
+      "body": {
+        "first_name_th": "สิระ",
+        "middle_name_th": "",
+        "last_name_th": "นาค",
+        "first_name_en": "Sira",
+        "middle_name_en": "",
+        "last_name_en": "Nak",
+        "date_of_birth": "1992-11-02",
+        "patient_hn": "HN654321",
+        "national_id": "0987654321098",
+        "passport_id": "BA7654321",
+        "phone_number": "0927654321",
+        "email": "s.n@example.com",
+        "gender": "M"
+      }
+    }
+  },
+  {
+    "httpRequest": {
+      "method": "GET",
+      "path": "/patient/search/BA7654321"
+    },
+    "httpResponse": {
+      "statusCode": 200,
+      "body": {
+        "first_name_th": "สิระ",
+        "middle_name_th": "",
+        "last_name_th": "นาค",
+        "first_name_en": "Sira",
+        "middle_name_en": "",
+        "last_name_en": "Nak",
+        "date_of_birth": "1992-11-02",
+        "patient_hn": "HN654321",
+        "national_id": "0987654321098",
+        "passport_id": "BA7654321",
+        "phone_number": "0927654321",
+        "email": "s.n@example.com",
+        "gender": "M"
+      }
+    }
+  }
+]
