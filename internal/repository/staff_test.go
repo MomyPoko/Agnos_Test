@@ -5,8 +5,10 @@ import (
 	"agnos/internal/entities"
 	"agnos/internal/interfaces"
 	"agnos/internal/repository"
+	"fmt"
 	"os"
 	"testing"
+	"time"
 
 	"github.com/stretchr/testify/assert"
 )
@@ -33,8 +35,10 @@ func TestRegisterStaff(t *testing.T)  {
 	TestConnectDB(t)
 
 	t.Run("PASS - create new staff", func(t *testing.T) {
+		randoNStr := fmt.Sprintf("%d", time.Now().UnixNano())
+     
         input := entities.Staff{
-            Username: "staff_test_1",
+            Username: randoNStr,
             Password: "hashed-password",
             Hospital: "hospital_a",
         }
@@ -44,13 +48,15 @@ func TestRegisterStaff(t *testing.T)  {
     })
 
 	t.Run("FAIL - duplicate staff", func(t *testing.T) {
+		username := fmt.Sprintf("dup_%d", time.Now().UnixNano())
+
         input1 := entities.Staff{
-            Username: "duplicate_user",
+            Username: username,
             Password: "pass1",
             Hospital: "hospital_a",
         }
         input2 := entities.Staff{
-            Username: "duplicate_user", 
+            Username: username, 
             Password: "pass2",
             Hospital: "hospital_b",
         }
@@ -65,8 +71,10 @@ func TestRegisterStaff(t *testing.T)  {
 
 func TestFindStaffByUsernameAndHospital(t *testing.T) {
 	t.Run("Pass - Found staff", func(t *testing.T) {
+		username := fmt.Sprintf("dup_%d", time.Now().UnixNano())
+
 		input := entities.Staff{
-			Username: "find_test_user",
+			Username: username,
 			Password: "pass123",
 			Hospital: "hospital_a",
 		}
